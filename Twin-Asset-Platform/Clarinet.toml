@@ -1,0 +1,19 @@
+[project]
+name = 'Twin-Asset-Platform'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.Asset-Twin-Marketplace]
+path = 'contracts/Asset-Twin-Marketplace.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
